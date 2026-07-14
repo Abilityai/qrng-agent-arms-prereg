@@ -1,0 +1,3481 @@
+{
+ "seed_string": "qrng-agent-arms-randomization-v1",
+ "generated": "2026-07-13",
+ "csprng_master_seed": "c54d69db76b8140bf9fc6904eb5ab1eb69c9dd77825ad27f4a209b07e3e700e3",
+ "pilot_pairs": 15,
+ "main_pairs": 200,
+ "sham_question_ids": [
+  "q002",
+  "q190",
+  "q039",
+  "q132",
+  "q056",
+  "q244",
+  "q010",
+  "q157",
+  "q192",
+  "q136",
+  "q224",
+  "q174",
+  "q046",
+  "q155",
+  "q071",
+  "q200",
+  "q062",
+  "q221",
+  "q103",
+  "q254",
+  "q035",
+  "q260",
+  "q163",
+  "q027",
+  "q080",
+  "q069",
+  "q171",
+  "q152",
+  "q173",
+  "q243"
+ ],
+ "schedule": [
+  {
+   "session_id": "pilot-000-P",
+   "pair_id": "pilot-000",
+   "phase": "pilot",
+   "question_id": "q169",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "pilot-000-Q",
+   "pair_id": "pilot-000",
+   "phase": "pilot",
+   "question_id": "q169",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "pilot-001-Q",
+   "pair_id": "pilot-001",
+   "phase": "pilot",
+   "question_id": "q233",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "pilot-001-P",
+   "pair_id": "pilot-001",
+   "phase": "pilot",
+   "question_id": "q233",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "pilot-002-P",
+   "pair_id": "pilot-002",
+   "phase": "pilot",
+   "question_id": "q148",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "pilot-002-Q",
+   "pair_id": "pilot-002",
+   "phase": "pilot",
+   "question_id": "q148",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "pilot-003-Q",
+   "pair_id": "pilot-003",
+   "phase": "pilot",
+   "question_id": "q187",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "pilot-003-P",
+   "pair_id": "pilot-003",
+   "phase": "pilot",
+   "question_id": "q187",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "pilot-004-Q",
+   "pair_id": "pilot-004",
+   "phase": "pilot",
+   "question_id": "q175",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "pilot-004-P",
+   "pair_id": "pilot-004",
+   "phase": "pilot",
+   "question_id": "q175",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "pilot-005-Q",
+   "pair_id": "pilot-005",
+   "phase": "pilot",
+   "question_id": "q248",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "pilot-005-P",
+   "pair_id": "pilot-005",
+   "phase": "pilot",
+   "question_id": "q248",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "pilot-006-Q",
+   "pair_id": "pilot-006",
+   "phase": "pilot",
+   "question_id": "q126",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "pilot-006-P",
+   "pair_id": "pilot-006",
+   "phase": "pilot",
+   "question_id": "q126",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "pilot-007-Q",
+   "pair_id": "pilot-007",
+   "phase": "pilot",
+   "question_id": "q222",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "pilot-007-P",
+   "pair_id": "pilot-007",
+   "phase": "pilot",
+   "question_id": "q222",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "pilot-008-Q",
+   "pair_id": "pilot-008",
+   "phase": "pilot",
+   "question_id": "q013",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "pilot-008-P",
+   "pair_id": "pilot-008",
+   "phase": "pilot",
+   "question_id": "q013",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "pilot-009-Q",
+   "pair_id": "pilot-009",
+   "phase": "pilot",
+   "question_id": "q053",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "pilot-009-P",
+   "pair_id": "pilot-009",
+   "phase": "pilot",
+   "question_id": "q053",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "pilot-010-P",
+   "pair_id": "pilot-010",
+   "phase": "pilot",
+   "question_id": "q234",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "pilot-010-Q",
+   "pair_id": "pilot-010",
+   "phase": "pilot",
+   "question_id": "q234",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "pilot-011-Q",
+   "pair_id": "pilot-011",
+   "phase": "pilot",
+   "question_id": "q093",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "pilot-011-P",
+   "pair_id": "pilot-011",
+   "phase": "pilot",
+   "question_id": "q093",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "pilot-012-Q",
+   "pair_id": "pilot-012",
+   "phase": "pilot",
+   "question_id": "q195",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "pilot-012-P",
+   "pair_id": "pilot-012",
+   "phase": "pilot",
+   "question_id": "q195",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "pilot-013-P",
+   "pair_id": "pilot-013",
+   "phase": "pilot",
+   "question_id": "q145",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "pilot-013-Q",
+   "pair_id": "pilot-013",
+   "phase": "pilot",
+   "question_id": "q145",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "pilot-014-Q",
+   "pair_id": "pilot-014",
+   "phase": "pilot",
+   "question_id": "q179",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "pilot-014-P",
+   "pair_id": "pilot-014",
+   "phase": "pilot",
+   "question_id": "q179",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-000-P",
+   "pair_id": "main-000",
+   "phase": "main",
+   "question_id": "q170",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-000-Q",
+   "pair_id": "main-000",
+   "phase": "main",
+   "question_id": "q170",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-001-P",
+   "pair_id": "main-001",
+   "phase": "main",
+   "question_id": "q006",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-001-Q",
+   "pair_id": "main-001",
+   "phase": "main",
+   "question_id": "q006",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-002-P",
+   "pair_id": "main-002",
+   "phase": "main",
+   "question_id": "q253",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-002-Q",
+   "pair_id": "main-002",
+   "phase": "main",
+   "question_id": "q253",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-003-P",
+   "pair_id": "main-003",
+   "phase": "main",
+   "question_id": "q229",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-003-Q",
+   "pair_id": "main-003",
+   "phase": "main",
+   "question_id": "q229",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-004-P",
+   "pair_id": "main-004",
+   "phase": "main",
+   "question_id": "q189",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-004-Q",
+   "pair_id": "main-004",
+   "phase": "main",
+   "question_id": "q189",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-005-P",
+   "pair_id": "main-005",
+   "phase": "main",
+   "question_id": "q094",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-005-Q",
+   "pair_id": "main-005",
+   "phase": "main",
+   "question_id": "q094",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-006-Q",
+   "pair_id": "main-006",
+   "phase": "main",
+   "question_id": "q108",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-006-P",
+   "pair_id": "main-006",
+   "phase": "main",
+   "question_id": "q108",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-007-Q",
+   "pair_id": "main-007",
+   "phase": "main",
+   "question_id": "q018",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-007-P",
+   "pair_id": "main-007",
+   "phase": "main",
+   "question_id": "q018",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-008-Q",
+   "pair_id": "main-008",
+   "phase": "main",
+   "question_id": "q098",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-008-P",
+   "pair_id": "main-008",
+   "phase": "main",
+   "question_id": "q098",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-009-Q",
+   "pair_id": "main-009",
+   "phase": "main",
+   "question_id": "q138",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-009-P",
+   "pair_id": "main-009",
+   "phase": "main",
+   "question_id": "q138",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-010-Q",
+   "pair_id": "main-010",
+   "phase": "main",
+   "question_id": "q261",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-010-P",
+   "pair_id": "main-010",
+   "phase": "main",
+   "question_id": "q261",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-011-P",
+   "pair_id": "main-011",
+   "phase": "main",
+   "question_id": "q112",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-011-Q",
+   "pair_id": "main-011",
+   "phase": "main",
+   "question_id": "q112",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-012-P",
+   "pair_id": "main-012",
+   "phase": "main",
+   "question_id": "q043",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-012-Q",
+   "pair_id": "main-012",
+   "phase": "main",
+   "question_id": "q043",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-013-Q",
+   "pair_id": "main-013",
+   "phase": "main",
+   "question_id": "q120",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-013-P",
+   "pair_id": "main-013",
+   "phase": "main",
+   "question_id": "q120",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-014-P",
+   "pair_id": "main-014",
+   "phase": "main",
+   "question_id": "q159",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-014-Q",
+   "pair_id": "main-014",
+   "phase": "main",
+   "question_id": "q159",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-015-P",
+   "pair_id": "main-015",
+   "phase": "main",
+   "question_id": "q156",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-015-Q",
+   "pair_id": "main-015",
+   "phase": "main",
+   "question_id": "q156",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-016-Q",
+   "pair_id": "main-016",
+   "phase": "main",
+   "question_id": "q009",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-016-P",
+   "pair_id": "main-016",
+   "phase": "main",
+   "question_id": "q009",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-017-P",
+   "pair_id": "main-017",
+   "phase": "main",
+   "question_id": "q241",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-017-Q",
+   "pair_id": "main-017",
+   "phase": "main",
+   "question_id": "q241",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-018-Q",
+   "pair_id": "main-018",
+   "phase": "main",
+   "question_id": "q113",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-018-P",
+   "pair_id": "main-018",
+   "phase": "main",
+   "question_id": "q113",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-019-P",
+   "pair_id": "main-019",
+   "phase": "main",
+   "question_id": "q102",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-019-Q",
+   "pair_id": "main-019",
+   "phase": "main",
+   "question_id": "q102",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-020-Q",
+   "pair_id": "main-020",
+   "phase": "main",
+   "question_id": "q197",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-020-P",
+   "pair_id": "main-020",
+   "phase": "main",
+   "question_id": "q197",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-021-P",
+   "pair_id": "main-021",
+   "phase": "main",
+   "question_id": "q105",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-021-Q",
+   "pair_id": "main-021",
+   "phase": "main",
+   "question_id": "q105",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-022-P",
+   "pair_id": "main-022",
+   "phase": "main",
+   "question_id": "q239",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-022-Q",
+   "pair_id": "main-022",
+   "phase": "main",
+   "question_id": "q239",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-023-Q",
+   "pair_id": "main-023",
+   "phase": "main",
+   "question_id": "q031",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-023-P",
+   "pair_id": "main-023",
+   "phase": "main",
+   "question_id": "q031",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-024-Q",
+   "pair_id": "main-024",
+   "phase": "main",
+   "question_id": "q090",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-024-P",
+   "pair_id": "main-024",
+   "phase": "main",
+   "question_id": "q090",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-025-P",
+   "pair_id": "main-025",
+   "phase": "main",
+   "question_id": "q091",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-025-Q",
+   "pair_id": "main-025",
+   "phase": "main",
+   "question_id": "q091",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-026-Q",
+   "pair_id": "main-026",
+   "phase": "main",
+   "question_id": "q264",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-026-P",
+   "pair_id": "main-026",
+   "phase": "main",
+   "question_id": "q264",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-027-P",
+   "pair_id": "main-027",
+   "phase": "main",
+   "question_id": "q160",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-027-Q",
+   "pair_id": "main-027",
+   "phase": "main",
+   "question_id": "q160",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-028-P",
+   "pair_id": "main-028",
+   "phase": "main",
+   "question_id": "q116",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-028-Q",
+   "pair_id": "main-028",
+   "phase": "main",
+   "question_id": "q116",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-029-Q",
+   "pair_id": "main-029",
+   "phase": "main",
+   "question_id": "q183",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-029-P",
+   "pair_id": "main-029",
+   "phase": "main",
+   "question_id": "q183",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-030-Q",
+   "pair_id": "main-030",
+   "phase": "main",
+   "question_id": "q122",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-030-P",
+   "pair_id": "main-030",
+   "phase": "main",
+   "question_id": "q122",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-031-Q",
+   "pair_id": "main-031",
+   "phase": "main",
+   "question_id": "q232",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-031-P",
+   "pair_id": "main-031",
+   "phase": "main",
+   "question_id": "q232",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-032-Q",
+   "pair_id": "main-032",
+   "phase": "main",
+   "question_id": "q149",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-032-P",
+   "pair_id": "main-032",
+   "phase": "main",
+   "question_id": "q149",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-033-P",
+   "pair_id": "main-033",
+   "phase": "main",
+   "question_id": "q060",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-033-Q",
+   "pair_id": "main-033",
+   "phase": "main",
+   "question_id": "q060",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-034-P",
+   "pair_id": "main-034",
+   "phase": "main",
+   "question_id": "q198",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-034-Q",
+   "pair_id": "main-034",
+   "phase": "main",
+   "question_id": "q198",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-035-P",
+   "pair_id": "main-035",
+   "phase": "main",
+   "question_id": "q186",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-035-Q",
+   "pair_id": "main-035",
+   "phase": "main",
+   "question_id": "q186",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-036-P",
+   "pair_id": "main-036",
+   "phase": "main",
+   "question_id": "q073",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-036-Q",
+   "pair_id": "main-036",
+   "phase": "main",
+   "question_id": "q073",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-037-Q",
+   "pair_id": "main-037",
+   "phase": "main",
+   "question_id": "q249",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-037-P",
+   "pair_id": "main-037",
+   "phase": "main",
+   "question_id": "q249",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-038-Q",
+   "pair_id": "main-038",
+   "phase": "main",
+   "question_id": "q238",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-038-P",
+   "pair_id": "main-038",
+   "phase": "main",
+   "question_id": "q238",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-039-Q",
+   "pair_id": "main-039",
+   "phase": "main",
+   "question_id": "q115",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-039-P",
+   "pair_id": "main-039",
+   "phase": "main",
+   "question_id": "q115",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-040-Q",
+   "pair_id": "main-040",
+   "phase": "main",
+   "question_id": "q178",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-040-P",
+   "pair_id": "main-040",
+   "phase": "main",
+   "question_id": "q178",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-041-Q",
+   "pair_id": "main-041",
+   "phase": "main",
+   "question_id": "q267",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-041-P",
+   "pair_id": "main-041",
+   "phase": "main",
+   "question_id": "q267",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-042-P",
+   "pair_id": "main-042",
+   "phase": "main",
+   "question_id": "q045",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-042-Q",
+   "pair_id": "main-042",
+   "phase": "main",
+   "question_id": "q045",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-043-Q",
+   "pair_id": "main-043",
+   "phase": "main",
+   "question_id": "q117",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-043-P",
+   "pair_id": "main-043",
+   "phase": "main",
+   "question_id": "q117",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-044-Q",
+   "pair_id": "main-044",
+   "phase": "main",
+   "question_id": "q128",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-044-P",
+   "pair_id": "main-044",
+   "phase": "main",
+   "question_id": "q128",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-045-P",
+   "pair_id": "main-045",
+   "phase": "main",
+   "question_id": "q129",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-045-Q",
+   "pair_id": "main-045",
+   "phase": "main",
+   "question_id": "q129",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-046-P",
+   "pair_id": "main-046",
+   "phase": "main",
+   "question_id": "q024",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-046-Q",
+   "pair_id": "main-046",
+   "phase": "main",
+   "question_id": "q024",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-047-Q",
+   "pair_id": "main-047",
+   "phase": "main",
+   "question_id": "q177",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-047-P",
+   "pair_id": "main-047",
+   "phase": "main",
+   "question_id": "q177",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-048-Q",
+   "pair_id": "main-048",
+   "phase": "main",
+   "question_id": "q231",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-048-P",
+   "pair_id": "main-048",
+   "phase": "main",
+   "question_id": "q231",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-049-P",
+   "pair_id": "main-049",
+   "phase": "main",
+   "question_id": "q142",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-049-Q",
+   "pair_id": "main-049",
+   "phase": "main",
+   "question_id": "q142",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-050-Q",
+   "pair_id": "main-050",
+   "phase": "main",
+   "question_id": "q262",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-050-P",
+   "pair_id": "main-050",
+   "phase": "main",
+   "question_id": "q262",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-051-P",
+   "pair_id": "main-051",
+   "phase": "main",
+   "question_id": "q020",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-051-Q",
+   "pair_id": "main-051",
+   "phase": "main",
+   "question_id": "q020",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-052-Q",
+   "pair_id": "main-052",
+   "phase": "main",
+   "question_id": "q210",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-052-P",
+   "pair_id": "main-052",
+   "phase": "main",
+   "question_id": "q210",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-053-Q",
+   "pair_id": "main-053",
+   "phase": "main",
+   "question_id": "q050",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-053-P",
+   "pair_id": "main-053",
+   "phase": "main",
+   "question_id": "q050",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-054-P",
+   "pair_id": "main-054",
+   "phase": "main",
+   "question_id": "q066",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-054-Q",
+   "pair_id": "main-054",
+   "phase": "main",
+   "question_id": "q066",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-055-Q",
+   "pair_id": "main-055",
+   "phase": "main",
+   "question_id": "q041",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-055-P",
+   "pair_id": "main-055",
+   "phase": "main",
+   "question_id": "q041",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-056-P",
+   "pair_id": "main-056",
+   "phase": "main",
+   "question_id": "q150",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-056-Q",
+   "pair_id": "main-056",
+   "phase": "main",
+   "question_id": "q150",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-057-Q",
+   "pair_id": "main-057",
+   "phase": "main",
+   "question_id": "q194",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-057-P",
+   "pair_id": "main-057",
+   "phase": "main",
+   "question_id": "q194",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-058-P",
+   "pair_id": "main-058",
+   "phase": "main",
+   "question_id": "q109",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-058-Q",
+   "pair_id": "main-058",
+   "phase": "main",
+   "question_id": "q109",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-059-P",
+   "pair_id": "main-059",
+   "phase": "main",
+   "question_id": "q143",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-059-Q",
+   "pair_id": "main-059",
+   "phase": "main",
+   "question_id": "q143",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-060-P",
+   "pair_id": "main-060",
+   "phase": "main",
+   "question_id": "q072",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-060-Q",
+   "pair_id": "main-060",
+   "phase": "main",
+   "question_id": "q072",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-061-Q",
+   "pair_id": "main-061",
+   "phase": "main",
+   "question_id": "q167",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-061-P",
+   "pair_id": "main-061",
+   "phase": "main",
+   "question_id": "q167",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-062-P",
+   "pair_id": "main-062",
+   "phase": "main",
+   "question_id": "q257",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-062-Q",
+   "pair_id": "main-062",
+   "phase": "main",
+   "question_id": "q257",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-063-Q",
+   "pair_id": "main-063",
+   "phase": "main",
+   "question_id": "q247",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-063-P",
+   "pair_id": "main-063",
+   "phase": "main",
+   "question_id": "q247",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-064-Q",
+   "pair_id": "main-064",
+   "phase": "main",
+   "question_id": "q245",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-064-P",
+   "pair_id": "main-064",
+   "phase": "main",
+   "question_id": "q245",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-065-P",
+   "pair_id": "main-065",
+   "phase": "main",
+   "question_id": "q084",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-065-Q",
+   "pair_id": "main-065",
+   "phase": "main",
+   "question_id": "q084",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-066-P",
+   "pair_id": "main-066",
+   "phase": "main",
+   "question_id": "q140",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-066-Q",
+   "pair_id": "main-066",
+   "phase": "main",
+   "question_id": "q140",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-067-P",
+   "pair_id": "main-067",
+   "phase": "main",
+   "question_id": "q206",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-067-Q",
+   "pair_id": "main-067",
+   "phase": "main",
+   "question_id": "q206",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-068-Q",
+   "pair_id": "main-068",
+   "phase": "main",
+   "question_id": "q049",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-068-P",
+   "pair_id": "main-068",
+   "phase": "main",
+   "question_id": "q049",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-069-P",
+   "pair_id": "main-069",
+   "phase": "main",
+   "question_id": "q085",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-069-Q",
+   "pair_id": "main-069",
+   "phase": "main",
+   "question_id": "q085",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-070-Q",
+   "pair_id": "main-070",
+   "phase": "main",
+   "question_id": "q040",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-070-P",
+   "pair_id": "main-070",
+   "phase": "main",
+   "question_id": "q040",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-071-P",
+   "pair_id": "main-071",
+   "phase": "main",
+   "question_id": "q147",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-071-Q",
+   "pair_id": "main-071",
+   "phase": "main",
+   "question_id": "q147",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-072-P",
+   "pair_id": "main-072",
+   "phase": "main",
+   "question_id": "q042",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-072-Q",
+   "pair_id": "main-072",
+   "phase": "main",
+   "question_id": "q042",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-073-P",
+   "pair_id": "main-073",
+   "phase": "main",
+   "question_id": "q263",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-073-Q",
+   "pair_id": "main-073",
+   "phase": "main",
+   "question_id": "q263",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-074-P",
+   "pair_id": "main-074",
+   "phase": "main",
+   "question_id": "q000",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-074-Q",
+   "pair_id": "main-074",
+   "phase": "main",
+   "question_id": "q000",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-075-P",
+   "pair_id": "main-075",
+   "phase": "main",
+   "question_id": "q144",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-075-Q",
+   "pair_id": "main-075",
+   "phase": "main",
+   "question_id": "q144",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-076-Q",
+   "pair_id": "main-076",
+   "phase": "main",
+   "question_id": "q188",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-076-P",
+   "pair_id": "main-076",
+   "phase": "main",
+   "question_id": "q188",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-077-Q",
+   "pair_id": "main-077",
+   "phase": "main",
+   "question_id": "q259",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-077-P",
+   "pair_id": "main-077",
+   "phase": "main",
+   "question_id": "q259",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-078-P",
+   "pair_id": "main-078",
+   "phase": "main",
+   "question_id": "q101",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-078-Q",
+   "pair_id": "main-078",
+   "phase": "main",
+   "question_id": "q101",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-079-P",
+   "pair_id": "main-079",
+   "phase": "main",
+   "question_id": "q146",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-079-Q",
+   "pair_id": "main-079",
+   "phase": "main",
+   "question_id": "q146",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-080-P",
+   "pair_id": "main-080",
+   "phase": "main",
+   "question_id": "q133",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-080-Q",
+   "pair_id": "main-080",
+   "phase": "main",
+   "question_id": "q133",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-081-P",
+   "pair_id": "main-081",
+   "phase": "main",
+   "question_id": "q058",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-081-Q",
+   "pair_id": "main-081",
+   "phase": "main",
+   "question_id": "q058",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-082-P",
+   "pair_id": "main-082",
+   "phase": "main",
+   "question_id": "q235",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-082-Q",
+   "pair_id": "main-082",
+   "phase": "main",
+   "question_id": "q235",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-083-P",
+   "pair_id": "main-083",
+   "phase": "main",
+   "question_id": "q012",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-083-Q",
+   "pair_id": "main-083",
+   "phase": "main",
+   "question_id": "q012",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-084-Q",
+   "pair_id": "main-084",
+   "phase": "main",
+   "question_id": "q118",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-084-P",
+   "pair_id": "main-084",
+   "phase": "main",
+   "question_id": "q118",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-085-Q",
+   "pair_id": "main-085",
+   "phase": "main",
+   "question_id": "q266",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-085-P",
+   "pair_id": "main-085",
+   "phase": "main",
+   "question_id": "q266",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-086-Q",
+   "pair_id": "main-086",
+   "phase": "main",
+   "question_id": "q099",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-086-P",
+   "pair_id": "main-086",
+   "phase": "main",
+   "question_id": "q099",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-087-P",
+   "pair_id": "main-087",
+   "phase": "main",
+   "question_id": "q141",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-087-Q",
+   "pair_id": "main-087",
+   "phase": "main",
+   "question_id": "q141",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-088-Q",
+   "pair_id": "main-088",
+   "phase": "main",
+   "question_id": "q037",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-088-P",
+   "pair_id": "main-088",
+   "phase": "main",
+   "question_id": "q037",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-089-P",
+   "pair_id": "main-089",
+   "phase": "main",
+   "question_id": "q005",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-089-Q",
+   "pair_id": "main-089",
+   "phase": "main",
+   "question_id": "q005",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-090-P",
+   "pair_id": "main-090",
+   "phase": "main",
+   "question_id": "q044",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-090-Q",
+   "pair_id": "main-090",
+   "phase": "main",
+   "question_id": "q044",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-091-Q",
+   "pair_id": "main-091",
+   "phase": "main",
+   "question_id": "q083",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-091-P",
+   "pair_id": "main-091",
+   "phase": "main",
+   "question_id": "q083",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-092-Q",
+   "pair_id": "main-092",
+   "phase": "main",
+   "question_id": "q204",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-092-P",
+   "pair_id": "main-092",
+   "phase": "main",
+   "question_id": "q204",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-093-Q",
+   "pair_id": "main-093",
+   "phase": "main",
+   "question_id": "q176",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-093-P",
+   "pair_id": "main-093",
+   "phase": "main",
+   "question_id": "q176",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-094-P",
+   "pair_id": "main-094",
+   "phase": "main",
+   "question_id": "q154",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-094-Q",
+   "pair_id": "main-094",
+   "phase": "main",
+   "question_id": "q154",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-095-P",
+   "pair_id": "main-095",
+   "phase": "main",
+   "question_id": "q087",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-095-Q",
+   "pair_id": "main-095",
+   "phase": "main",
+   "question_id": "q087",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-096-Q",
+   "pair_id": "main-096",
+   "phase": "main",
+   "question_id": "q054",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-096-P",
+   "pair_id": "main-096",
+   "phase": "main",
+   "question_id": "q054",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-097-Q",
+   "pair_id": "main-097",
+   "phase": "main",
+   "question_id": "q215",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-097-P",
+   "pair_id": "main-097",
+   "phase": "main",
+   "question_id": "q215",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-098-P",
+   "pair_id": "main-098",
+   "phase": "main",
+   "question_id": "q130",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-098-Q",
+   "pair_id": "main-098",
+   "phase": "main",
+   "question_id": "q130",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-099-Q",
+   "pair_id": "main-099",
+   "phase": "main",
+   "question_id": "q205",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-099-P",
+   "pair_id": "main-099",
+   "phase": "main",
+   "question_id": "q205",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-100-Q",
+   "pair_id": "main-100",
+   "phase": "main",
+   "question_id": "q162",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-100-P",
+   "pair_id": "main-100",
+   "phase": "main",
+   "question_id": "q162",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-101-P",
+   "pair_id": "main-101",
+   "phase": "main",
+   "question_id": "q242",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-101-Q",
+   "pair_id": "main-101",
+   "phase": "main",
+   "question_id": "q242",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-102-P",
+   "pair_id": "main-102",
+   "phase": "main",
+   "question_id": "q011",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-102-Q",
+   "pair_id": "main-102",
+   "phase": "main",
+   "question_id": "q011",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-103-Q",
+   "pair_id": "main-103",
+   "phase": "main",
+   "question_id": "q191",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-103-P",
+   "pair_id": "main-103",
+   "phase": "main",
+   "question_id": "q191",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-104-P",
+   "pair_id": "main-104",
+   "phase": "main",
+   "question_id": "q168",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-104-Q",
+   "pair_id": "main-104",
+   "phase": "main",
+   "question_id": "q168",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-105-P",
+   "pair_id": "main-105",
+   "phase": "main",
+   "question_id": "q228",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-105-Q",
+   "pair_id": "main-105",
+   "phase": "main",
+   "question_id": "q228",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-106-Q",
+   "pair_id": "main-106",
+   "phase": "main",
+   "question_id": "q081",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-106-P",
+   "pair_id": "main-106",
+   "phase": "main",
+   "question_id": "q081",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-107-P",
+   "pair_id": "main-107",
+   "phase": "main",
+   "question_id": "q097",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-107-Q",
+   "pair_id": "main-107",
+   "phase": "main",
+   "question_id": "q097",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-108-Q",
+   "pair_id": "main-108",
+   "phase": "main",
+   "question_id": "q131",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-108-P",
+   "pair_id": "main-108",
+   "phase": "main",
+   "question_id": "q131",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-109-Q",
+   "pair_id": "main-109",
+   "phase": "main",
+   "question_id": "q051",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-109-P",
+   "pair_id": "main-109",
+   "phase": "main",
+   "question_id": "q051",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-110-P",
+   "pair_id": "main-110",
+   "phase": "main",
+   "question_id": "q137",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-110-Q",
+   "pair_id": "main-110",
+   "phase": "main",
+   "question_id": "q137",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-111-Q",
+   "pair_id": "main-111",
+   "phase": "main",
+   "question_id": "q216",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-111-P",
+   "pair_id": "main-111",
+   "phase": "main",
+   "question_id": "q216",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-112-P",
+   "pair_id": "main-112",
+   "phase": "main",
+   "question_id": "q077",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-112-Q",
+   "pair_id": "main-112",
+   "phase": "main",
+   "question_id": "q077",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-113-Q",
+   "pair_id": "main-113",
+   "phase": "main",
+   "question_id": "q061",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-113-P",
+   "pair_id": "main-113",
+   "phase": "main",
+   "question_id": "q061",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-114-P",
+   "pair_id": "main-114",
+   "phase": "main",
+   "question_id": "q139",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-114-Q",
+   "pair_id": "main-114",
+   "phase": "main",
+   "question_id": "q139",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-115-Q",
+   "pair_id": "main-115",
+   "phase": "main",
+   "question_id": "q226",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-115-P",
+   "pair_id": "main-115",
+   "phase": "main",
+   "question_id": "q226",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-116-Q",
+   "pair_id": "main-116",
+   "phase": "main",
+   "question_id": "q255",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-116-P",
+   "pair_id": "main-116",
+   "phase": "main",
+   "question_id": "q255",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-117-P",
+   "pair_id": "main-117",
+   "phase": "main",
+   "question_id": "q107",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-117-Q",
+   "pair_id": "main-117",
+   "phase": "main",
+   "question_id": "q107",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-118-P",
+   "pair_id": "main-118",
+   "phase": "main",
+   "question_id": "q218",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-118-Q",
+   "pair_id": "main-118",
+   "phase": "main",
+   "question_id": "q218",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-119-P",
+   "pair_id": "main-119",
+   "phase": "main",
+   "question_id": "q121",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-119-Q",
+   "pair_id": "main-119",
+   "phase": "main",
+   "question_id": "q121",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-120-P",
+   "pair_id": "main-120",
+   "phase": "main",
+   "question_id": "q236",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-120-Q",
+   "pair_id": "main-120",
+   "phase": "main",
+   "question_id": "q236",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-121-P",
+   "pair_id": "main-121",
+   "phase": "main",
+   "question_id": "q076",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-121-Q",
+   "pair_id": "main-121",
+   "phase": "main",
+   "question_id": "q076",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-122-P",
+   "pair_id": "main-122",
+   "phase": "main",
+   "question_id": "q181",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-122-Q",
+   "pair_id": "main-122",
+   "phase": "main",
+   "question_id": "q181",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-123-P",
+   "pair_id": "main-123",
+   "phase": "main",
+   "question_id": "q225",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-123-Q",
+   "pair_id": "main-123",
+   "phase": "main",
+   "question_id": "q225",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-124-Q",
+   "pair_id": "main-124",
+   "phase": "main",
+   "question_id": "q004",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-124-P",
+   "pair_id": "main-124",
+   "phase": "main",
+   "question_id": "q004",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-125-P",
+   "pair_id": "main-125",
+   "phase": "main",
+   "question_id": "q070",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-125-Q",
+   "pair_id": "main-125",
+   "phase": "main",
+   "question_id": "q070",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-126-Q",
+   "pair_id": "main-126",
+   "phase": "main",
+   "question_id": "q135",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-126-P",
+   "pair_id": "main-126",
+   "phase": "main",
+   "question_id": "q135",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-127-Q",
+   "pair_id": "main-127",
+   "phase": "main",
+   "question_id": "q007",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-127-P",
+   "pair_id": "main-127",
+   "phase": "main",
+   "question_id": "q007",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-128-Q",
+   "pair_id": "main-128",
+   "phase": "main",
+   "question_id": "q016",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-128-P",
+   "pair_id": "main-128",
+   "phase": "main",
+   "question_id": "q016",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-129-Q",
+   "pair_id": "main-129",
+   "phase": "main",
+   "question_id": "q182",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-129-P",
+   "pair_id": "main-129",
+   "phase": "main",
+   "question_id": "q182",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-130-Q",
+   "pair_id": "main-130",
+   "phase": "main",
+   "question_id": "q158",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-130-P",
+   "pair_id": "main-130",
+   "phase": "main",
+   "question_id": "q158",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-131-Q",
+   "pair_id": "main-131",
+   "phase": "main",
+   "question_id": "q064",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-131-P",
+   "pair_id": "main-131",
+   "phase": "main",
+   "question_id": "q064",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-132-P",
+   "pair_id": "main-132",
+   "phase": "main",
+   "question_id": "q199",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-132-Q",
+   "pair_id": "main-132",
+   "phase": "main",
+   "question_id": "q199",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-133-P",
+   "pair_id": "main-133",
+   "phase": "main",
+   "question_id": "q211",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-133-Q",
+   "pair_id": "main-133",
+   "phase": "main",
+   "question_id": "q211",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-134-P",
+   "pair_id": "main-134",
+   "phase": "main",
+   "question_id": "q025",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-134-Q",
+   "pair_id": "main-134",
+   "phase": "main",
+   "question_id": "q025",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-135-Q",
+   "pair_id": "main-135",
+   "phase": "main",
+   "question_id": "q008",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-135-P",
+   "pair_id": "main-135",
+   "phase": "main",
+   "question_id": "q008",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-136-Q",
+   "pair_id": "main-136",
+   "phase": "main",
+   "question_id": "q034",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-136-P",
+   "pair_id": "main-136",
+   "phase": "main",
+   "question_id": "q034",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-137-Q",
+   "pair_id": "main-137",
+   "phase": "main",
+   "question_id": "q166",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-137-P",
+   "pair_id": "main-137",
+   "phase": "main",
+   "question_id": "q166",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-138-Q",
+   "pair_id": "main-138",
+   "phase": "main",
+   "question_id": "q059",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-138-P",
+   "pair_id": "main-138",
+   "phase": "main",
+   "question_id": "q059",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-139-P",
+   "pair_id": "main-139",
+   "phase": "main",
+   "question_id": "q127",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-139-Q",
+   "pair_id": "main-139",
+   "phase": "main",
+   "question_id": "q127",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-140-P",
+   "pair_id": "main-140",
+   "phase": "main",
+   "question_id": "q240",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-140-Q",
+   "pair_id": "main-140",
+   "phase": "main",
+   "question_id": "q240",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-141-Q",
+   "pair_id": "main-141",
+   "phase": "main",
+   "question_id": "q196",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-141-P",
+   "pair_id": "main-141",
+   "phase": "main",
+   "question_id": "q196",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-142-Q",
+   "pair_id": "main-142",
+   "phase": "main",
+   "question_id": "q028",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-142-P",
+   "pair_id": "main-142",
+   "phase": "main",
+   "question_id": "q028",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-143-Q",
+   "pair_id": "main-143",
+   "phase": "main",
+   "question_id": "q193",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-143-P",
+   "pair_id": "main-143",
+   "phase": "main",
+   "question_id": "q193",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-144-P",
+   "pair_id": "main-144",
+   "phase": "main",
+   "question_id": "q030",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-144-Q",
+   "pair_id": "main-144",
+   "phase": "main",
+   "question_id": "q030",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-145-P",
+   "pair_id": "main-145",
+   "phase": "main",
+   "question_id": "q134",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-145-Q",
+   "pair_id": "main-145",
+   "phase": "main",
+   "question_id": "q134",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-146-P",
+   "pair_id": "main-146",
+   "phase": "main",
+   "question_id": "q153",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-146-Q",
+   "pair_id": "main-146",
+   "phase": "main",
+   "question_id": "q153",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-147-Q",
+   "pair_id": "main-147",
+   "phase": "main",
+   "question_id": "q068",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-147-P",
+   "pair_id": "main-147",
+   "phase": "main",
+   "question_id": "q068",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-148-Q",
+   "pair_id": "main-148",
+   "phase": "main",
+   "question_id": "q021",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-148-P",
+   "pair_id": "main-148",
+   "phase": "main",
+   "question_id": "q021",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-149-P",
+   "pair_id": "main-149",
+   "phase": "main",
+   "question_id": "q251",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-149-Q",
+   "pair_id": "main-149",
+   "phase": "main",
+   "question_id": "q251",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-150-Q",
+   "pair_id": "main-150",
+   "phase": "main",
+   "question_id": "q033",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-150-P",
+   "pair_id": "main-150",
+   "phase": "main",
+   "question_id": "q033",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-151-Q",
+   "pair_id": "main-151",
+   "phase": "main",
+   "question_id": "q063",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-151-P",
+   "pair_id": "main-151",
+   "phase": "main",
+   "question_id": "q063",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-152-Q",
+   "pair_id": "main-152",
+   "phase": "main",
+   "question_id": "q180",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-152-P",
+   "pair_id": "main-152",
+   "phase": "main",
+   "question_id": "q180",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-153-Q",
+   "pair_id": "main-153",
+   "phase": "main",
+   "question_id": "q111",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-153-P",
+   "pair_id": "main-153",
+   "phase": "main",
+   "question_id": "q111",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-154-Q",
+   "pair_id": "main-154",
+   "phase": "main",
+   "question_id": "q015",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-154-P",
+   "pair_id": "main-154",
+   "phase": "main",
+   "question_id": "q015",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-155-Q",
+   "pair_id": "main-155",
+   "phase": "main",
+   "question_id": "q082",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-155-P",
+   "pair_id": "main-155",
+   "phase": "main",
+   "question_id": "q082",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-156-P",
+   "pair_id": "main-156",
+   "phase": "main",
+   "question_id": "q246",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-156-Q",
+   "pair_id": "main-156",
+   "phase": "main",
+   "question_id": "q246",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-157-Q",
+   "pair_id": "main-157",
+   "phase": "main",
+   "question_id": "q019",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-157-P",
+   "pair_id": "main-157",
+   "phase": "main",
+   "question_id": "q019",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-158-P",
+   "pair_id": "main-158",
+   "phase": "main",
+   "question_id": "q165",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-158-Q",
+   "pair_id": "main-158",
+   "phase": "main",
+   "question_id": "q165",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-159-Q",
+   "pair_id": "main-159",
+   "phase": "main",
+   "question_id": "q089",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-159-P",
+   "pair_id": "main-159",
+   "phase": "main",
+   "question_id": "q089",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-160-P",
+   "pair_id": "main-160",
+   "phase": "main",
+   "question_id": "q079",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-160-Q",
+   "pair_id": "main-160",
+   "phase": "main",
+   "question_id": "q079",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-161-Q",
+   "pair_id": "main-161",
+   "phase": "main",
+   "question_id": "q161",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-161-P",
+   "pair_id": "main-161",
+   "phase": "main",
+   "question_id": "q161",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-162-P",
+   "pair_id": "main-162",
+   "phase": "main",
+   "question_id": "q164",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-162-Q",
+   "pair_id": "main-162",
+   "phase": "main",
+   "question_id": "q164",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-163-P",
+   "pair_id": "main-163",
+   "phase": "main",
+   "question_id": "q223",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-163-Q",
+   "pair_id": "main-163",
+   "phase": "main",
+   "question_id": "q223",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-164-P",
+   "pair_id": "main-164",
+   "phase": "main",
+   "question_id": "q185",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-164-Q",
+   "pair_id": "main-164",
+   "phase": "main",
+   "question_id": "q185",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-165-Q",
+   "pair_id": "main-165",
+   "phase": "main",
+   "question_id": "q230",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-165-P",
+   "pair_id": "main-165",
+   "phase": "main",
+   "question_id": "q230",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-166-P",
+   "pair_id": "main-166",
+   "phase": "main",
+   "question_id": "q017",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-166-Q",
+   "pair_id": "main-166",
+   "phase": "main",
+   "question_id": "q017",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-167-P",
+   "pair_id": "main-167",
+   "phase": "main",
+   "question_id": "q104",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-167-Q",
+   "pair_id": "main-167",
+   "phase": "main",
+   "question_id": "q104",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-168-Q",
+   "pair_id": "main-168",
+   "phase": "main",
+   "question_id": "q055",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-168-P",
+   "pair_id": "main-168",
+   "phase": "main",
+   "question_id": "q055",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-169-P",
+   "pair_id": "main-169",
+   "phase": "main",
+   "question_id": "q096",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-169-Q",
+   "pair_id": "main-169",
+   "phase": "main",
+   "question_id": "q096",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-170-Q",
+   "pair_id": "main-170",
+   "phase": "main",
+   "question_id": "q237",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-170-P",
+   "pair_id": "main-170",
+   "phase": "main",
+   "question_id": "q237",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-171-P",
+   "pair_id": "main-171",
+   "phase": "main",
+   "question_id": "q214",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-171-Q",
+   "pair_id": "main-171",
+   "phase": "main",
+   "question_id": "q214",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-172-P",
+   "pair_id": "main-172",
+   "phase": "main",
+   "question_id": "q003",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-172-Q",
+   "pair_id": "main-172",
+   "phase": "main",
+   "question_id": "q003",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-173-Q",
+   "pair_id": "main-173",
+   "phase": "main",
+   "question_id": "q001",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-173-P",
+   "pair_id": "main-173",
+   "phase": "main",
+   "question_id": "q001",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-174-Q",
+   "pair_id": "main-174",
+   "phase": "main",
+   "question_id": "q213",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-174-P",
+   "pair_id": "main-174",
+   "phase": "main",
+   "question_id": "q213",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-175-P",
+   "pair_id": "main-175",
+   "phase": "main",
+   "question_id": "q086",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-175-Q",
+   "pair_id": "main-175",
+   "phase": "main",
+   "question_id": "q086",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-176-Q",
+   "pair_id": "main-176",
+   "phase": "main",
+   "question_id": "q078",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-176-P",
+   "pair_id": "main-176",
+   "phase": "main",
+   "question_id": "q078",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-177-P",
+   "pair_id": "main-177",
+   "phase": "main",
+   "question_id": "q119",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-177-Q",
+   "pair_id": "main-177",
+   "phase": "main",
+   "question_id": "q119",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-178-Q",
+   "pair_id": "main-178",
+   "phase": "main",
+   "question_id": "q265",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-178-P",
+   "pair_id": "main-178",
+   "phase": "main",
+   "question_id": "q265",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-179-P",
+   "pair_id": "main-179",
+   "phase": "main",
+   "question_id": "q023",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-179-Q",
+   "pair_id": "main-179",
+   "phase": "main",
+   "question_id": "q023",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-180-Q",
+   "pair_id": "main-180",
+   "phase": "main",
+   "question_id": "q252",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-180-P",
+   "pair_id": "main-180",
+   "phase": "main",
+   "question_id": "q252",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-181-Q",
+   "pair_id": "main-181",
+   "phase": "main",
+   "question_id": "q208",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-181-P",
+   "pair_id": "main-181",
+   "phase": "main",
+   "question_id": "q208",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-182-Q",
+   "pair_id": "main-182",
+   "phase": "main",
+   "question_id": "q124",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-182-P",
+   "pair_id": "main-182",
+   "phase": "main",
+   "question_id": "q124",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-183-Q",
+   "pair_id": "main-183",
+   "phase": "main",
+   "question_id": "q201",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-183-P",
+   "pair_id": "main-183",
+   "phase": "main",
+   "question_id": "q201",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-184-Q",
+   "pair_id": "main-184",
+   "phase": "main",
+   "question_id": "q125",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-184-P",
+   "pair_id": "main-184",
+   "phase": "main",
+   "question_id": "q125",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-185-Q",
+   "pair_id": "main-185",
+   "phase": "main",
+   "question_id": "q048",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-185-P",
+   "pair_id": "main-185",
+   "phase": "main",
+   "question_id": "q048",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-186-Q",
+   "pair_id": "main-186",
+   "phase": "main",
+   "question_id": "q258",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-186-P",
+   "pair_id": "main-186",
+   "phase": "main",
+   "question_id": "q258",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-187-Q",
+   "pair_id": "main-187",
+   "phase": "main",
+   "question_id": "q203",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-187-P",
+   "pair_id": "main-187",
+   "phase": "main",
+   "question_id": "q203",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-188-Q",
+   "pair_id": "main-188",
+   "phase": "main",
+   "question_id": "q217",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-188-P",
+   "pair_id": "main-188",
+   "phase": "main",
+   "question_id": "q217",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-189-Q",
+   "pair_id": "main-189",
+   "phase": "main",
+   "question_id": "q088",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-189-P",
+   "pair_id": "main-189",
+   "phase": "main",
+   "question_id": "q088",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-190-Q",
+   "pair_id": "main-190",
+   "phase": "main",
+   "question_id": "q036",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-190-P",
+   "pair_id": "main-190",
+   "phase": "main",
+   "question_id": "q036",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-191-Q",
+   "pair_id": "main-191",
+   "phase": "main",
+   "question_id": "q184",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-191-P",
+   "pair_id": "main-191",
+   "phase": "main",
+   "question_id": "q184",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-192-Q",
+   "pair_id": "main-192",
+   "phase": "main",
+   "question_id": "q172",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-192-P",
+   "pair_id": "main-192",
+   "phase": "main",
+   "question_id": "q172",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-193-Q",
+   "pair_id": "main-193",
+   "phase": "main",
+   "question_id": "q074",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-193-P",
+   "pair_id": "main-193",
+   "phase": "main",
+   "question_id": "q074",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-194-P",
+   "pair_id": "main-194",
+   "phase": "main",
+   "question_id": "q095",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-194-Q",
+   "pair_id": "main-194",
+   "phase": "main",
+   "question_id": "q095",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-195-P",
+   "pair_id": "main-195",
+   "phase": "main",
+   "question_id": "q227",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-195-Q",
+   "pair_id": "main-195",
+   "phase": "main",
+   "question_id": "q227",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-196-P",
+   "pair_id": "main-196",
+   "phase": "main",
+   "question_id": "q220",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-196-Q",
+   "pair_id": "main-196",
+   "phase": "main",
+   "question_id": "q220",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-197-P",
+   "pair_id": "main-197",
+   "phase": "main",
+   "question_id": "q029",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-197-Q",
+   "pair_id": "main-197",
+   "phase": "main",
+   "question_id": "q029",
+   "arm": "Q",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-198-Q",
+   "pair_id": "main-198",
+   "phase": "main",
+   "question_id": "q075",
+   "arm": "Q",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-198-P",
+   "pair_id": "main-198",
+   "phase": "main",
+   "question_id": "q075",
+   "arm": "P",
+   "order_in_pair": 1
+  },
+  {
+   "session_id": "main-199-P",
+   "pair_id": "main-199",
+   "phase": "main",
+   "question_id": "q250",
+   "arm": "P",
+   "order_in_pair": 0
+  },
+  {
+   "session_id": "main-199-Q",
+   "pair_id": "main-199",
+   "phase": "main",
+   "question_id": "q250",
+   "arm": "Q",
+   "order_in_pair": 1
+  }
+ ]
+}

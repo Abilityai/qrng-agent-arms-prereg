@@ -1,0 +1,1078 @@
+{
+ "generated": "2026-07-13",
+ "count": 268,
+ "questions": [
+  {
+   "id": "q000",
+   "text": "What non-obvious connection does the knowledge base suggest around active inference anchorability test?"
+  },
+  {
+   "id": "q001",
+   "text": "Where does the current thinking on active inference anchorability test most likely break down?"
+  },
+  {
+   "id": "q002",
+   "text": "What non-obvious connection does the knowledge base suggest around agent absorption capacity determinant?"
+  },
+  {
+   "id": "q003",
+   "text": "Where does the current thinking on agent absorption capacity determinant most likely break down?"
+  },
+  {
+   "id": "q004",
+   "text": "What non-obvious connection does the knowledge base suggest around agent architecture convergence?"
+  },
+  {
+   "id": "q005",
+   "text": "Where does the current thinking on agent architecture convergence most likely break down?"
+  },
+  {
+   "id": "q006",
+   "text": "What non-obvious connection does the knowledge base suggest around agent autonomy intuition boundary?"
+  },
+  {
+   "id": "q007",
+   "text": "Where does the current thinking on agent autonomy intuition boundary most likely break down?"
+  },
+  {
+   "id": "q008",
+   "text": "What non-obvious connection does the knowledge base suggest around agent employment frame durability?"
+  },
+  {
+   "id": "q009",
+   "text": "Where does the current thinking on agent employment frame durability most likely break down?"
+  },
+  {
+   "id": "q010",
+   "text": "What non-obvious connection does the knowledge base suggest around agent era apprenticeship collapse?"
+  },
+  {
+   "id": "q011",
+   "text": "Where does the current thinking on agent era apprenticeship collapse most likely break down?"
+  },
+  {
+   "id": "q012",
+   "text": "What non-obvious connection does the knowledge base suggest around agent era skill premium?"
+  },
+  {
+   "id": "q013",
+   "text": "Where does the current thinking on agent era skill premium most likely break down?"
+  },
+  {
+   "id": "q014",
+   "text": "What non-obvious connection does the knowledge base suggest around agent governance enabler crossover?"
+  },
+  {
+   "id": "q015",
+   "text": "Where does the current thinking on agent governance enabler crossover most likely break down?"
+  },
+  {
+   "id": "q016",
+   "text": "What non-obvious connection does the knowledge base suggest around agent identity locus?"
+  },
+  {
+   "id": "q017",
+   "text": "Where does the current thinking on agent identity locus most likely break down?"
+  },
+  {
+   "id": "q018",
+   "text": "What non-obvious connection does the knowledge base suggest around agent led growth durability?"
+  },
+  {
+   "id": "q019",
+   "text": "Where does the current thinking on agent led growth durability most likely break down?"
+  },
+  {
+   "id": "q020",
+   "text": "What non-obvious connection does the knowledge base suggest around agent management role durability?"
+  },
+  {
+   "id": "q021",
+   "text": "Where does the current thinking on agent management role durability most likely break down?"
+  },
+  {
+   "id": "q022",
+   "text": "What non-obvious connection does the knowledge base suggest around agent manager accountability relay?"
+  },
+  {
+   "id": "q023",
+   "text": "Where does the current thinking on agent manager accountability relay most likely break down?"
+  },
+  {
+   "id": "q024",
+   "text": "What non-obvious connection does the knowledge base suggest around agent manager role novelty?"
+  },
+  {
+   "id": "q025",
+   "text": "Where does the current thinking on agent manager role novelty most likely break down?"
+  },
+  {
+   "id": "q026",
+   "text": "What non-obvious connection does the knowledge base suggest around agent native business models?"
+  },
+  {
+   "id": "q027",
+   "text": "Where does the current thinking on agent native business models most likely break down?"
+  },
+  {
+   "id": "q028",
+   "text": "What non-obvious connection does the knowledge base suggest around agent production gap durability?"
+  },
+  {
+   "id": "q029",
+   "text": "Where does the current thinking on agent production gap durability most likely break down?"
+  },
+  {
+   "id": "q030",
+   "text": "What non-obvious connection does the knowledge base suggest around agent span of control?"
+  },
+  {
+   "id": "q031",
+   "text": "Where does the current thinking on agent span of control most likely break down?"
+  },
+  {
+   "id": "q032",
+   "text": "What non-obvious connection does the knowledge base suggest around agent sprawl registry primitive?"
+  },
+  {
+   "id": "q033",
+   "text": "Where does the current thinking on agent sprawl registry primitive most likely break down?"
+  },
+  {
+   "id": "q034",
+   "text": "What non-obvious connection does the knowledge base suggest around agent track record survivorship?"
+  },
+  {
+   "id": "q035",
+   "text": "Where does the current thinking on agent track record survivorship most likely break down?"
+  },
+  {
+   "id": "q036",
+   "text": "What non-obvious connection does the knowledge base suggest around agent unit economics gate?"
+  },
+  {
+   "id": "q037",
+   "text": "Where does the current thinking on agent unit economics gate most likely break down?"
+  },
+  {
+   "id": "q038",
+   "text": "What non-obvious connection does the knowledge base suggest around agent zero trust primitive?"
+  },
+  {
+   "id": "q039",
+   "text": "Where does the current thinking on agent zero trust primitive most likely break down?"
+  },
+  {
+   "id": "q040",
+   "text": "What non-obvious connection does the knowledge base suggest around agentic ai power concentration?"
+  },
+  {
+   "id": "q041",
+   "text": "Where does the current thinking on agentic ai power concentration most likely break down?"
+  },
+  {
+   "id": "q042",
+   "text": "What non-obvious connection does the knowledge base suggest around agentic ai regulation principle?"
+  },
+  {
+   "id": "q043",
+   "text": "Where does the current thinking on agentic ai regulation principle most likely break down?"
+  },
+  {
+   "id": "q044",
+   "text": "What non-obvious connection does the knowledge base suggest around agentic benchmark saturation signal?"
+  },
+  {
+   "id": "q045",
+   "text": "Where does the current thinking on agentic benchmark saturation signal most likely break down?"
+  },
+  {
+   "id": "q046",
+   "text": "What non-obvious connection does the knowledge base suggest around agentic capability plateau?"
+  },
+  {
+   "id": "q047",
+   "text": "Where does the current thinking on agentic capability plateau most likely break down?"
+  },
+  {
+   "id": "q048",
+   "text": "What non-obvious connection does the knowledge base suggest around agentic org ownership locus?"
+  },
+  {
+   "id": "q049",
+   "text": "Where does the current thinking on agentic org ownership locus most likely break down?"
+  },
+  {
+   "id": "q050",
+   "text": "What non-obvious connection does the knowledge base suggest around agentic org structure by segment?"
+  },
+  {
+   "id": "q051",
+   "text": "Where does the current thinking on agentic org structure by segment most likely break down?"
+  },
+  {
+   "id": "q052",
+   "text": "What non-obvious connection does the knowledge base suggest around ai driven change management?"
+  },
+  {
+   "id": "q053",
+   "text": "Where does the current thinking on ai driven change management most likely break down?"
+  },
+  {
+   "id": "q054",
+   "text": "What non-obvious connection does the knowledge base suggest around ai forecaster parity durability?"
+  },
+  {
+   "id": "q055",
+   "text": "Where does the current thinking on ai forecaster parity durability most likely break down?"
+  },
+  {
+   "id": "q056",
+   "text": "What non-obvious connection does the knowledge base suggest around ai stack decoupling propagation?"
+  },
+  {
+   "id": "q057",
+   "text": "Where does the current thinking on ai stack decoupling propagation most likely break down?"
+  },
+  {
+   "id": "q058",
+   "text": "What non-obvious connection does the knowledge base suggest around anticipatory memory primitive?"
+  },
+  {
+   "id": "q059",
+   "text": "Where does the current thinking on anticipatory memory primitive most likely break down?"
+  },
+  {
+   "id": "q060",
+   "text": "What non-obvious connection does the knowledge base suggest around architecture over models?"
+  },
+  {
+   "id": "q061",
+   "text": "Where does the current thinking on architecture over models most likely break down?"
+  },
+  {
+   "id": "q062",
+   "text": "What non-obvious connection does the knowledge base suggest around background execution memory pollution?"
+  },
+  {
+   "id": "q063",
+   "text": "Where does the current thinking on background execution memory pollution most likely break down?"
+  },
+  {
+   "id": "q064",
+   "text": "What non-obvious connection does the knowledge base suggest around bitemporal memory primitive?"
+  },
+  {
+   "id": "q065",
+   "text": "Where does the current thinking on bitemporal memory primitive most likely break down?"
+  },
+  {
+   "id": "q066",
+   "text": "What non-obvious connection does the knowledge base suggest around bitemporal read model architecture?"
+  },
+  {
+   "id": "q067",
+   "text": "Where does the current thinking on bitemporal read model architecture most likely break down?"
+  },
+  {
+   "id": "q068",
+   "text": "What non-obvious connection does the knowledge base suggest around capability trend extrapolation trust?"
+  },
+  {
+   "id": "q069",
+   "text": "Where does the current thinking on capability trend extrapolation trust most likely break down?"
+  },
+  {
+   "id": "q070",
+   "text": "What non-obvious connection does the knowledge base suggest around checker independence economics?"
+  },
+  {
+   "id": "q071",
+   "text": "Where does the current thinking on checker independence economics most likely break down?"
+  },
+  {
+   "id": "q072",
+   "text": "What non-obvious connection does the knowledge base suggest around china slowdown risk tolerance?"
+  },
+  {
+   "id": "q073",
+   "text": "Where does the current thinking on china slowdown risk tolerance most likely break down?"
+  },
+  {
+   "id": "q074",
+   "text": "What non-obvious connection does the knowledge base suggest around chokepoint weaponization asymmetry?"
+  },
+  {
+   "id": "q075",
+   "text": "Where does the current thinking on chokepoint weaponization asymmetry most likely break down?"
+  },
+  {
+   "id": "q076",
+   "text": "What non-obvious connection does the knowledge base suggest around continuity vs memory primitive?"
+  },
+  {
+   "id": "q077",
+   "text": "Where does the current thinking on continuity vs memory primitive most likely break down?"
+  },
+  {
+   "id": "q078",
+   "text": "What non-obvious connection does the knowledge base suggest around control rollback hysteresis test?"
+  },
+  {
+   "id": "q079",
+   "text": "Where does the current thinking on control rollback hysteresis test most likely break down?"
+  },
+  {
+   "id": "q080",
+   "text": "What non-obvious connection does the knowledge base suggest around coordination layer formalization?"
+  },
+  {
+   "id": "q081",
+   "text": "Where does the current thinking on coordination layer formalization most likely break down?"
+  },
+  {
+   "id": "q082",
+   "text": "What non-obvious connection does the knowledge base suggest around decomposition continuity relocation?"
+  },
+  {
+   "id": "q083",
+   "text": "Where does the current thinking on decomposition continuity relocation most likely break down?"
+  },
+  {
+   "id": "q084",
+   "text": "What non-obvious connection does the knowledge base suggest around dual chokepoint strategy?"
+  },
+  {
+   "id": "q085",
+   "text": "Where does the current thinking on dual chokepoint strategy most likely break down?"
+  },
+  {
+   "id": "q086",
+   "text": "What non-obvious connection does the knowledge base suggest around dual process witness consilience?"
+  },
+  {
+   "id": "q087",
+   "text": "Where does the current thinking on dual process witness consilience most likely break down?"
+  },
+  {
+   "id": "q088",
+   "text": "What non-obvious connection does the knowledge base suggest around dubai flight safety may 11?"
+  },
+  {
+   "id": "q089",
+   "text": "Where does the current thinking on dubai flight safety may 11 most likely break down?"
+  },
+  {
+   "id": "q090",
+   "text": "What non-obvious connection does the knowledge base suggest around emergent agent coordination?"
+  },
+  {
+   "id": "q091",
+   "text": "Where does the current thinking on emergent agent coordination most likely break down?"
+  },
+  {
+   "id": "q092",
+   "text": "What non-obvious connection does the knowledge base suggest around evidence based personalized nutrition from biomarkers?"
+  },
+  {
+   "id": "q093",
+   "text": "Where does the current thinking on evidence based personalized nutrition from biomarkers most likely break down?"
+  },
+  {
+   "id": "q094",
+   "text": "What non-obvious connection does the knowledge base suggest around evolving memory connectivity?"
+  },
+  {
+   "id": "q095",
+   "text": "Where does the current thinking on evolving memory connectivity most likely break down?"
+  },
+  {
+   "id": "q096",
+   "text": "What non-obvious connection does the knowledge base suggest around evolving memory stability governance?"
+  },
+  {
+   "id": "q097",
+   "text": "Where does the current thinking on evolving memory stability governance most likely break down?"
+  },
+  {
+   "id": "q098",
+   "text": "What non-obvious connection does the knowledge base suggest around formal epistemic memory layer?"
+  },
+  {
+   "id": "q099",
+   "text": "Where does the current thinking on formal epistemic memory layer most likely break down?"
+  },
+  {
+   "id": "q100",
+   "text": "What non-obvious connection does the knowledge base suggest around graceful degradation ceiling?"
+  },
+  {
+   "id": "q101",
+   "text": "Where does the current thinking on graceful degradation ceiling most likely break down?"
+  },
+  {
+   "id": "q102",
+   "text": "What non-obvious connection does the knowledge base suggest around graph vs vector retrieval advantage?"
+  },
+  {
+   "id": "q103",
+   "text": "Where does the current thinking on graph vs vector retrieval advantage most likely break down?"
+  },
+  {
+   "id": "q104",
+   "text": "What non-obvious connection does the knowledge base suggest around hantavirus cruise ship outbreak modeling?"
+  },
+  {
+   "id": "q105",
+   "text": "Where does the current thinking on hantavirus cruise ship outbreak modeling most likely break down?"
+  },
+  {
+   "id": "q106",
+   "text": "What non-obvious connection does the knowledge base suggest around harness engineering codifiability?"
+  },
+  {
+   "id": "q107",
+   "text": "Where does the current thinking on harness engineering codifiability most likely break down?"
+  },
+  {
+   "id": "q108",
+   "text": "What non-obvious connection does the knowledge base suggest around harness minimalism vs machinery?"
+  },
+  {
+   "id": "q109",
+   "text": "Where does the current thinking on harness minimalism vs machinery most likely break down?"
+  },
+  {
+   "id": "q110",
+   "text": "What non-obvious connection does the knowledge base suggest around harness model coevolution ceiling?"
+  },
+  {
+   "id": "q111",
+   "text": "Where does the current thinking on harness model coevolution ceiling most likely break down?"
+  },
+  {
+   "id": "q112",
+   "text": "What non-obvious connection does the knowledge base suggest around harness reliability ceiling?"
+  },
+  {
+   "id": "q113",
+   "text": "Where does the current thinking on harness reliability ceiling most likely break down?"
+  },
+  {
+   "id": "q114",
+   "text": "What non-obvious connection does the knowledge base suggest around hormuz blockade tipping point?"
+  },
+  {
+   "id": "q115",
+   "text": "Where does the current thinking on hormuz blockade tipping point most likely break down?"
+  },
+  {
+   "id": "q116",
+   "text": "What non-obvious connection does the knowledge base suggest around hormuz declared closure regime?"
+  },
+  {
+   "id": "q117",
+   "text": "Where does the current thinking on hormuz declared closure regime most likely break down?"
+  },
+  {
+   "id": "q118",
+   "text": "What non-obvious connection does the knowledge base suggest around hormuz toll regime institutionalization?"
+  },
+  {
+   "id": "q119",
+   "text": "Where does the current thinking on hormuz toll regime institutionalization most likely break down?"
+  },
+  {
+   "id": "q120",
+   "text": "What non-obvious connection does the knowledge base suggest around identity defense present bias loop?"
+  },
+  {
+   "id": "q121",
+   "text": "Where does the current thinking on identity defense present bias loop most likely break down?"
+  },
+  {
+   "id": "q122",
+   "text": "What non-obvious connection does the knowledge base suggest around inference time oracle ceiling?"
+  },
+  {
+   "id": "q123",
+   "text": "Where does the current thinking on inference time oracle ceiling most likely break down?"
+  },
+  {
+   "id": "q124",
+   "text": "What non-obvious connection does the knowledge base suggest around inter agent memory sync?"
+  },
+  {
+   "id": "q125",
+   "text": "Where does the current thinking on inter agent memory sync most likely break down?"
+  },
+  {
+   "id": "q126",
+   "text": "What non-obvious connection does the knowledge base suggest around iran deal framework durability?"
+  },
+  {
+   "id": "q127",
+   "text": "Where does the current thinking on iran deal framework durability most likely break down?"
+  },
+  {
+   "id": "q128",
+   "text": "What non-obvious connection does the knowledge base suggest around iran deal hormuz reclosure?"
+  },
+  {
+   "id": "q129",
+   "text": "Where does the current thinking on iran deal hormuz reclosure most likely break down?"
+  },
+  {
+   "id": "q130",
+   "text": "What non-obvious connection does the knowledge base suggest around iran deal implementation?"
+  },
+  {
+   "id": "q131",
+   "text": "Where does the current thinking on iran deal implementation most likely break down?"
+  },
+  {
+   "id": "q132",
+   "text": "What non-obvious connection does the knowledge base suggest around iran deal survival?"
+  },
+  {
+   "id": "q133",
+   "text": "Where does the current thinking on iran deal survival most likely break down?"
+  },
+  {
+   "id": "q134",
+   "text": "What non-obvious connection does the knowledge base suggest around iran decapitation cascade?"
+  },
+  {
+   "id": "q135",
+   "text": "Where does the current thinking on iran decapitation cascade most likely break down?"
+  },
+  {
+   "id": "q136",
+   "text": "What non-obvious connection does the knowledge base suggest around iran hormuz enforcement threshold?"
+  },
+  {
+   "id": "q137",
+   "text": "Where does the current thinking on iran hormuz enforcement threshold most likely break down?"
+  },
+  {
+   "id": "q138",
+   "text": "What non-obvious connection does the knowledge base suggest around iran iaea exclusion irreversibility?"
+  },
+  {
+   "id": "q139",
+   "text": "Where does the current thinking on iran iaea exclusion irreversibility most likely break down?"
+  },
+  {
+   "id": "q140",
+   "text": "What non-obvious connection does the knowledge base suggest around iran iaea verification restorability?"
+  },
+  {
+   "id": "q141",
+   "text": "Where does the current thinking on iran iaea verification restorability most likely break down?"
+  },
+  {
+   "id": "q142",
+   "text": "What non-obvious connection does the knowledge base suggest around iran proxy fragmentation reversibility?"
+  },
+  {
+   "id": "q143",
+   "text": "Where does the current thinking on iran proxy fragmentation reversibility most likely break down?"
+  },
+  {
+   "id": "q144",
+   "text": "What non-obvious connection does the knowledge base suggest around iran proxy network fragmentation?"
+  },
+  {
+   "id": "q145",
+   "text": "Where does the current thinking on iran proxy network fragmentation most likely break down?"
+  },
+  {
+   "id": "q146",
+   "text": "What non-obvious connection does the knowledge base suggest around iran second strike outcome?"
+  },
+  {
+   "id": "q147",
+   "text": "Where does the current thinking on iran second strike outcome most likely break down?"
+  },
+  {
+   "id": "q148",
+   "text": "What non-obvious connection does the knowledge base suggest around lebanon binding constraint?"
+  },
+  {
+   "id": "q149",
+   "text": "Where does the current thinking on lebanon binding constraint most likely break down?"
+  },
+  {
+   "id": "q150",
+   "text": "What non-obvious connection does the knowledge base suggest around long horizon failure topology?"
+  },
+  {
+   "id": "q151",
+   "text": "Where does the current thinking on long horizon failure topology most likely break down?"
+  },
+  {
+   "id": "q152",
+   "text": "What non-obvious connection does the knowledge base suggest around memory benchmark task value gap?"
+  },
+  {
+   "id": "q153",
+   "text": "Where does the current thinking on memory benchmark task value gap most likely break down?"
+  },
+  {
+   "id": "q154",
+   "text": "What non-obvious connection does the knowledge base suggest around memory governance axis?"
+  },
+  {
+   "id": "q155",
+   "text": "Where does the current thinking on memory governance axis most likely break down?"
+  },
+  {
+   "id": "q156",
+   "text": "What non-obvious connection does the knowledge base suggest around memory moat durability?"
+  },
+  {
+   "id": "q157",
+   "text": "Where does the current thinking on memory moat durability most likely break down?"
+  },
+  {
+   "id": "q158",
+   "text": "What non-obvious connection does the knowledge base suggest around memory provenance role collapse?"
+  },
+  {
+   "id": "q159",
+   "text": "Where does the current thinking on memory provenance role collapse most likely break down?"
+  },
+  {
+   "id": "q160",
+   "text": "What non-obvious connection does the knowledge base suggest around memory retrieval latency relevance?"
+  },
+  {
+   "id": "q161",
+   "text": "Where does the current thinking on memory retrieval latency relevance most likely break down?"
+  },
+  {
+   "id": "q162",
+   "text": "What non-obvious connection does the knowledge base suggest around memory type taxonomy load bearing?"
+  },
+  {
+   "id": "q163",
+   "text": "Where does the current thinking on memory type taxonomy load bearing most likely break down?"
+  },
+  {
+   "id": "q164",
+   "text": "What non-obvious connection does the knowledge base suggest around metabolism vs partition?"
+  },
+  {
+   "id": "q165",
+   "text": "Where does the current thinking on metabolism vs partition most likely break down?"
+  },
+  {
+   "id": "q166",
+   "text": "What non-obvious connection does the knowledge base suggest around multi principal memory governance?"
+  },
+  {
+   "id": "q167",
+   "text": "Where does the current thinking on multi principal memory governance most likely break down?"
+  },
+  {
+   "id": "q168",
+   "text": "What non-obvious connection does the knowledge base suggest around neuro symbolic orchestration primitive?"
+  },
+  {
+   "id": "q169",
+   "text": "Where does the current thinking on neuro symbolic orchestration primitive most likely break down?"
+  },
+  {
+   "id": "q170",
+   "text": "What non-obvious connection does the knowledge base suggest around neuroscience memory generalizability?"
+  },
+  {
+   "id": "q171",
+   "text": "Where does the current thinking on neuroscience memory generalizability most likely break down?"
+  },
+  {
+   "id": "q172",
+   "text": "What non-obvious connection does the knowledge base suggest around non verifiable process anchor?"
+  },
+  {
+   "id": "q173",
+   "text": "Where does the current thinking on non verifiable process anchor most likely break down?"
+  },
+  {
+   "id": "q174",
+   "text": "What non-obvious connection does the knowledge base suggest around procedural memory primitive?"
+  },
+  {
+   "id": "q175",
+   "text": "Where does the current thinking on procedural memory primitive most likely break down?"
+  },
+  {
+   "id": "q176",
+   "text": "What non-obvious connection does the knowledge base suggest around production pnl floor trajectory?"
+  },
+  {
+   "id": "q177",
+   "text": "Where does the current thinking on production pnl floor trajectory most likely break down?"
+  },
+  {
+   "id": "q178",
+   "text": "What non-obvious connection does the knowledge base suggest around read path tension surfacing?"
+  },
+  {
+   "id": "q179",
+   "text": "Where does the current thinking on read path tension surfacing most likely break down?"
+  },
+  {
+   "id": "q180",
+   "text": "What non-obvious connection does the knowledge base suggest around regulated oversight pipeline bifurcation?"
+  },
+  {
+   "id": "q181",
+   "text": "Where does the current thinking on regulated oversight pipeline bifurcation most likely break down?"
+  },
+  {
+   "id": "q182",
+   "text": "What non-obvious connection does the knowledge base suggest around reversibility checkpoint invariant?"
+  },
+  {
+   "id": "q183",
+   "text": "Where does the current thinking on reversibility checkpoint invariant most likely break down?"
+  },
+  {
+   "id": "q184",
+   "text": "What non-obvious connection does the knowledge base suggest around russia ukraine ceasefire trajectory?"
+  },
+  {
+   "id": "q185",
+   "text": "Where does the current thinking on russia ukraine ceasefire trajectory most likely break down?"
+  },
+  {
+   "id": "q186",
+   "text": "What non-obvious connection does the knowledge base suggest around russia war economy ceiling?"
+  },
+  {
+   "id": "q187",
+   "text": "Where does the current thinking on russia war economy ceiling most likely break down?"
+  },
+  {
+   "id": "q188",
+   "text": "What non-obvious connection does the knowledge base suggest around selective forgetting primitive?"
+  },
+  {
+   "id": "q189",
+   "text": "Where does the current thinking on selective forgetting primitive most likely break down?"
+  },
+  {
+   "id": "q190",
+   "text": "What non-obvious connection does the knowledge base suggest around self improving agent ceiling?"
+  },
+  {
+   "id": "q191",
+   "text": "Where does the current thinking on self improving agent ceiling most likely break down?"
+  },
+  {
+   "id": "q192",
+   "text": "What non-obvious connection does the knowledge base suggest around self transparency function tradeoff?"
+  },
+  {
+   "id": "q193",
+   "text": "Where does the current thinking on self transparency function tradeoff most likely break down?"
+  },
+  {
+   "id": "q194",
+   "text": "What non-obvious connection does the knowledge base suggest around single author tension scarcity?"
+  },
+  {
+   "id": "q195",
+   "text": "Where does the current thinking on single author tension scarcity most likely break down?"
+  },
+  {
+   "id": "q196",
+   "text": "What non-obvious connection does the knowledge base suggest around sleep time consolidation integrity?"
+  },
+  {
+   "id": "q197",
+   "text": "Where does the current thinking on sleep time consolidation integrity most likely break down?"
+  },
+  {
+   "id": "q198",
+   "text": "What non-obvious connection does the knowledge base suggest around spacex ipo risk analysis?"
+  },
+  {
+   "id": "q199",
+   "text": "Where does the current thinking on spacex ipo risk analysis most likely break down?"
+  },
+  {
+   "id": "q200",
+   "text": "What non-obvious connection does the knowledge base suggest around specialist vs generalist agents?"
+  },
+  {
+   "id": "q201",
+   "text": "Where does the current thinking on specialist vs generalist agents most likely break down?"
+  },
+  {
+   "id": "q202",
+   "text": "What non-obvious connection does the knowledge base suggest around structured memory validation?"
+  },
+  {
+   "id": "q203",
+   "text": "Where does the current thinking on structured memory validation most likely break down?"
+  },
+  {
+   "id": "q204",
+   "text": "What non-obvious connection does the knowledge base suggest around taiwan 2027 threshold anchor?"
+  },
+  {
+   "id": "q205",
+   "text": "Where does the current thinking on taiwan 2027 threshold anchor most likely break down?"
+  },
+  {
+   "id": "q206",
+   "text": "What non-obvious connection does the knowledge base suggest around taiwan grayzone ratchet?"
+  },
+  {
+   "id": "q207",
+   "text": "Where does the current thinking on taiwan grayzone ratchet most likely break down?"
+  },
+  {
+   "id": "q208",
+   "text": "What non-obvious connection does the knowledge base suggest around task horizon ceiling escape?"
+  },
+  {
+   "id": "q209",
+   "text": "Where does the current thinking on task horizon ceiling escape most likely break down?"
+  },
+  {
+   "id": "q210",
+   "text": "What non-obvious connection does the knowledge base suggest around tech decoupling irreversibility?"
+  },
+  {
+   "id": "q211",
+   "text": "Where does the current thinking on tech decoupling irreversibility most likely break down?"
+  },
+  {
+   "id": "q212",
+   "text": "What non-obvious connection does the knowledge base suggest around tension independence certification?"
+  },
+  {
+   "id": "q213",
+   "text": "Where does the current thinking on tension independence certification most likely break down?"
+  },
+  {
+   "id": "q214",
+   "text": "What non-obvious connection does the knowledge base suggest around thinker prover memory closure?"
+  },
+  {
+   "id": "q215",
+   "text": "Where does the current thinking on thinker prover memory closure most likely break down?"
+  },
+  {
+   "id": "q216",
+   "text": "What non-obvious connection does the knowledge base suggest around trinity agent level design patterns?"
+  },
+  {
+   "id": "q217",
+   "text": "Where does the current thinking on trinity agent level design patterns most likely break down?"
+  },
+  {
+   "id": "q218",
+   "text": "What non-obvious connection does the knowledge base suggest around trinity agent orchestration reliability?"
+  },
+  {
+   "id": "q219",
+   "text": "Where does the current thinking on trinity agent orchestration reliability most likely break down?"
+  },
+  {
+   "id": "q220",
+   "text": "What non-obvious connection does the knowledge base suggest around trinity agent security and trust boundaries?"
+  },
+  {
+   "id": "q221",
+   "text": "Where does the current thinking on trinity agent security and trust boundaries most likely break down?"
+  },
+  {
+   "id": "q222",
+   "text": "What non-obvious connection does the knowledge base suggest around trinity community growth automation?"
+  },
+  {
+   "id": "q223",
+   "text": "Where does the current thinking on trinity community growth automation most likely break down?"
+  },
+  {
+   "id": "q224",
+   "text": "What non-obvious connection does the knowledge base suggest around trinity multiagent coordination reliability?"
+  },
+  {
+   "id": "q225",
+   "text": "Where does the current thinking on trinity multiagent coordination reliability most likely break down?"
+  },
+  {
+   "id": "q226",
+   "text": "What non-obvious connection does the knowledge base suggest around trinity observability and reliability measurement?"
+  },
+  {
+   "id": "q227",
+   "text": "Where does the current thinking on trinity observability and reliability measurement most likely break down?"
+  },
+  {
+   "id": "q228",
+   "text": "What non-obvious connection does the knowledge base suggest around trinity positioning gtm?"
+  },
+  {
+   "id": "q229",
+   "text": "Where does the current thinking on trinity positioning gtm most likely break down?"
+  },
+  {
+   "id": "q230",
+   "text": "What non-obvious connection does the knowledge base suggest around trinity reliable agent template?"
+  },
+  {
+   "id": "q231",
+   "text": "Where does the current thinking on trinity reliable agent template most likely break down?"
+  },
+  {
+   "id": "q232",
+   "text": "What non-obvious connection does the knowledge base suggest around trinity scalability ceiling?"
+  },
+  {
+   "id": "q233",
+   "text": "Where does the current thinking on trinity scalability ceiling most likely break down?"
+  },
+  {
+   "id": "q234",
+   "text": "What non-obvious connection does the knowledge base suggest around trinity unified production architecture?"
+  },
+  {
+   "id": "q235",
+   "text": "Where does the current thinking on trinity unified production architecture most likely break down?"
+  },
+  {
+   "id": "q236",
+   "text": "What non-obvious connection does the knowledge base suggest around ukraine aid handoff durability?"
+  },
+  {
+   "id": "q237",
+   "text": "Where does the current thinking on ukraine aid handoff durability most likely break down?"
+  },
+  {
+   "id": "q238",
+   "text": "What non-obvious connection does the knowledge base suggest around ukraine security guarantee credibility?"
+  },
+  {
+   "id": "q239",
+   "text": "Where does the current thinking on ukraine security guarantee credibility most likely break down?"
+  },
+  {
+   "id": "q240",
+   "text": "What non-obvious connection does the knowledge base suggest around us china detente durability?"
+  },
+  {
+   "id": "q241",
+   "text": "Where does the current thinking on us china detente durability most likely break down?"
+  },
+  {
+   "id": "q242",
+   "text": "What non-obvious connection does the knowledge base suggest around world models plateau escape?"
+  },
+  {
+   "id": "q243",
+   "text": "Where does the current thinking on world models plateau escape most likely break down?"
+  },
+  {
+   "id": "q244",
+   "text": "What theme is quietly recurring across unrelated parts of the knowledge base?"
+  },
+  {
+   "id": "q245",
+   "text": "Which two distant domains in the knowledge base share a hidden mechanism?"
+  },
+  {
+   "id": "q246",
+   "text": "What assumption does the knowledge base treat as settled that deserves a challenge?"
+  },
+  {
+   "id": "q247",
+   "text": "What idea in the knowledge base is most underdeveloped relative to its importance?"
+  },
+  {
+   "id": "q248",
+   "text": "Where do decision-science and consciousness threads intersect unexpectedly?"
+  },
+  {
+   "id": "q249",
+   "text": "What would the knowledge base predict about the next year of agent architecture?"
+  },
+  {
+   "id": "q250",
+   "text": "Which old note deserves to be revisited in light of newer thinking?"
+  },
+  {
+   "id": "q251",
+   "text": "What contradiction between notes has gone unnoticed?"
+  },
+  {
+   "id": "q252",
+   "text": "What practical decision would the knowledge base change if taken seriously?"
+  },
+  {
+   "id": "q253",
+   "text": "What is the most fragile inference chain currently relied upon?"
+  },
+  {
+   "id": "q254",
+   "text": "Which framework in the knowledge base is applied too broadly?"
+  },
+  {
+   "id": "q255",
+   "text": "What signal is the knowledge base primed to over-detect?"
+  },
+  {
+   "id": "q256",
+   "text": "Which converged conclusion would benefit most from a steelman of its opposite?"
+  },
+  {
+   "id": "q257",
+   "text": "What does the knowledge base imply about attention as a scarce resource?"
+  },
+  {
+   "id": "q258",
+   "text": "Where does the forecasting strand contradict the consciousness strand?"
+  },
+  {
+   "id": "q259",
+   "text": "What second-order effect of agent autonomy is underexplored?"
+  },
+  {
+   "id": "q260",
+   "text": "Which metaphor in the knowledge base is doing load-bearing argumentative work?"
+  },
+  {
+   "id": "q261",
+   "text": "What would falsify the knowledge base's most cherished framework?"
+  },
+  {
+   "id": "q262",
+   "text": "Which recent note most changes the meaning of an old note?"
+  },
+  {
+   "id": "q263",
+   "text": "What question is conspicuously absent from the thinking registry?"
+  },
+  {
+   "id": "q264",
+   "text": "Where is identity doing hidden work in an ostensibly technical argument?"
+  },
+  {
+   "id": "q265",
+   "text": "What incentive gradient shapes which insights get captured?"
+  },
+  {
+   "id": "q266",
+   "text": "Which pair of book-derived insights conflict when applied to the same decision?"
+  },
+  {
+   "id": "q267",
+   "text": "What structural property repeats across markets, brains, and agent fleets?"
+  }
+ ]
+}

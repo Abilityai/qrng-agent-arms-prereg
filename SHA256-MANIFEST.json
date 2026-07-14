@@ -1,0 +1,12 @@
+{
+ "registration": "qrng-agent-arms-prereg-v1",
+ "git_tag_commit": "c4f1478",
+ "repository": "github.com/Abilityai/experiment-agent-qrng-arms (private; tag verifiable on request)",
+ "frozen": "2026-07-14",
+ "files": {
+  "PROTOCOL.md": "8f47735d561473625d383d9f999abe145277f731189ab5fe36cb33867e4ab072",
+  "experiment.json": "f40363b80e792743169c5513a21a49402577921f4f62bd8964fee73ad46f7a91",
+  "questions.json": "401c7ea96be265154b860277a459cb9a683dbde5299f5ce05045f9ebb3f6c2cc",
+  "randomization.json": "022060e1188ab7adbdd1ffcb3cb120744ce5298a3de742e4115f5370167a1545"
+ }
+}

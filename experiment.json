@@ -1,0 +1,32 @@
+{
+ "engine_version": "1.2",
+ "protocol": "experiment/PROTOCOL.md @ tag qrng-agent-arms-prereg-v1 (pending)",
+ "explorer_model": "claude-sonnet-5",
+ "explorer_max_tokens": 1600,
+ "rater_model": "claude-haiku-4-5-20251001",
+ "rater_max_tokens": 300,
+ "rater_variants": 3,
+ "knn_k": 7,
+ "seed_notes_used": 3,
+ "bridge_notes_used": 2,
+ "excerpt_chars": 1200,
+ "context_template": "Exploration session for the QRNG-Agent-Arms experiment. Open question: {question}",
+ "anu_min_interval_s": 90,
+ "mock_alpha": 0.35,
+ "rater_panel": [
+  {
+   "model": "claude-haiku-4-5-20251001",
+   "persona": "You are the PRAGMATIST rater: weigh most whether the knowledge-base owner would actually act on these findings."
+  },
+  {
+   "model": "claude-sonnet-5",
+   "persona": "You are the SCHOLAR rater: weigh most whether every claim is precisely grounded in the excerpted notes."
+  },
+  {
+   "model": "claude-haiku-4-5-20251001",
+   "persona": "You are the SKEPTIC rater: weigh most whether the findings are genuinely non-obvious rather than restatements of the excerpts."
+  }
+ ],
+ "explorer_k_main": 3,
+ "explorer_k_pilot": 1
+}
